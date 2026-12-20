@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meetup-kumamoto.github.io/sitemap.xml
